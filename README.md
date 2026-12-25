@@ -1,18 +1,28 @@
-# GitHub Repository Bootstrap
+# HealthPolicyBeacon
 
-[GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
+Health-policy intelligence that monitors clinical guidance, public-health policy, and pharmaceutical regulation, detects changes, and links source evidence to jurisdictions, products, and obligations.
 
-**A GitHub-native foundation for repository standards and agent work recovery—without surrendering repository ownership to an external control plane.**
+Health and pharmaceutical organizations operate across changing guidance and regulatory requirements. Relevant documents may be published by different authorities, apply to different jurisdictions or products, and change over time. HealthPolicyBeacon is intended to help users monitor these changes, understand the source evidence, and identify which jurisdictions, products, or obligations may be affected.
 
-A conventional repository template solves the first day of a project. Bootstrap addresses two harder lifecycle problems: safely evolving shared engineering standards, and giving AI agents durable, recoverable work state without introducing an external state service or transferring repository ownership.
+The product concept focuses on:
+- Monitoring relevant clinical guidance, public-health policy, and pharmaceutical regulatory documents.
+- Detecting and summarizing changes between published versions.
+- Linking source evidence to jurisdictions, products, and potential obligations.
+- Preserving publication dates, effective dates, source context, and uncertainty.
+- Supporting human review of policy and regulatory changes.
 
-This repository is both the maintained implementation and the canonical GitHub template source. It supports three deliberate workflows:
+These are product capability areas to validate, not claims of complete source or jurisdiction coverage, validated change-detection accuracy, guaranteed compliance, or official regulatory authority. The product is not legal or clinical advice.
 
-- **Initialize** new repositories from a reusable engineering baseline.
-- **Adopt** existing repositories through read-only assessment and a reviewable pull request, without recreating the project.
-- **Update** shared, explicitly managed files from an immutable Bootstrap revision through a deterministic plan and destination pull request.
+## Product documentation
 
-The design is ownership-aware: shared files can evolve, while project-owned files, owner-managed settings, and independently managed components remain outside the updater's write authority.
+- [Product overview](docs/product/overview.md)
+- [Product scope and boundaries](docs/product/scope.md)
+- [Competitive landscape](docs/product/competitive-landscape.md)
+- [Naming status](docs/product/naming.md)
+- [Product discovery questions](docs/product/discovery-questions.md)
+- [Documentation index](docs/product/README.md)
+
+> **Repository engineering baseline:** The sections below retain the inherited repository governance, contribution, adoption, and agent guidance. They describe how this repository is maintained; they are not HealthPolicyBeacon product capabilities.
 
 ## Why this exists
 
